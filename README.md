@@ -31,3 +31,18 @@ In this folder must be files `m.dat` and `vec.dat`
 
 - 1024 - matrix and vector size
 - 1 - count of threads
+
+# About omp_sim.cpp
+
+## Complie omp_sim.cpp
+
+`g++ omp_sim.cpp -fopenmp timer/timer.cpp reader/reader.cpp foldercreater/foldercreater.cpp -I timer -I reader -I foldercreater.cpp -DMATHSIZE=1024 -o ./bin/osim1024.exe`
+
+`g++ omp_sim.cpp -fopenmp timer/timer.cpp reader/reader.cpp foldercreater/foldercreater.cpp -I timer -I reader -I foldercreater.cpp -DMATHSIZE=4096 -o ./bin/osim4096`
+
+## Run omp_sim.cpp
+
+`./osim4096.exe 0 2` 
+
+- 0 - debug off (other int = debug on)
+- 2 - count of threads
