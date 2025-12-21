@@ -6,6 +6,7 @@
 #include <iostream>
 #include <string>
 #include <cmath>
+#include <ctime>
 
 #ifndef MATHSIZE
 #define MATHSIZE 1024
@@ -62,7 +63,7 @@ int main(int argc, char* argv[]){
     } while(dif > 1e-8 && it++ < 10000);
 
     save_results(timer.elapsed(), it, x, debug);
-    
+
     return 0;
 }
 
@@ -80,7 +81,7 @@ double mult_vec_row(double* vec, double* mat_row, int i){
 
 void save_results(double elapsed, int iterations, double* x, int debug_flag){
     printf("iterations: %d\n", iterations);
-    printf("time: %10.8f\n", elapsed);
+    printf("time: %.12le\n", elapsed);
     if(debug_flag){
         printf("--- answer ---\n");
         print_vec(x, MATHSIZE);

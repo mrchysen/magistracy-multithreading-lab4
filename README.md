@@ -5,8 +5,29 @@
 Binary file of sim.cpp need to be with folder `./[size]_[proc_count]/`
 In this folder must be files `m.dat` and `vec.dat`
 
-## Compilation
+## Compilation sim.cpp
 
-`g++ sim.cpp timer/timer.cpp reader/reader.cpp foldercreater/foldercreater.cpp -I timer -I reader -I foldercreater.cpp -DMATHSIZE=3 -o ./bin/sim.exe`
+`g++ sim.cpp timer/timer.cpp reader/reader.cpp foldercreater/foldercreater.cpp -I timer -I reader -I foldercreater.cpp -DMATHSIZE=4096 -o ./bin/sim4096.exe`
 
 `g++ sim.cpp timer/timer.cpp reader/reader.cpp foldercreater/foldercreater.cpp -I timer -I reader -I foldercreater.cpp -DMATHSIZE=3 -o ./bin/sim3`
+
+## Run sim.cpp
+
+`./sim3 0`
+
+- 0 - debug off (other int = debug on)
+
+# About data_generator.cpp
+
+## Complie data_generator.cpp
+
+`g++ data_generator.cpp foldercreater/foldercreater.cpp -I foldercreater.cpp -o ./bin/gen.exe`
+
+`g++ data_generator.cpp foldercreater/foldercreater.cpp -I foldercreater.cpp -o ./bin/gen`
+
+## Run data_generator.cpp
+
+`./gen 1024 1` 
+
+- 1024 - matrix and vector size
+- 1 - count of threads
