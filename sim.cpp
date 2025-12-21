@@ -17,7 +17,7 @@ double mult_vec_row(double* vec, double* mat_row, int i);
 void save_results(double elapsed, int iterations, double* x, int debug_flag);
 
 int main(int argc, char* argv[]){
-    int debug = stoi(argv[1]);
+    int debug = atoi(argv[1]);
 
     static double* A[MATHSIZE];       // Матрица 
     for(int i = 0; i < MATHSIZE; i++) {

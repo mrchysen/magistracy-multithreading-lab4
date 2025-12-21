@@ -1,6 +1,8 @@
 #ifndef READER_H
 #define READER_H
 
+#include <stdexcept>
+
 // Объявления функций для чтения данных из файлов
 // Испольуется для однопоточной программы и OMP
 void read_vector_to(double* vec, int size);

@@ -5,6 +5,7 @@
     #include <windows.h>
 #else
     #include <sys/time.h>
+    #include <cstdlib>
 #endif
 
 class Timer {
