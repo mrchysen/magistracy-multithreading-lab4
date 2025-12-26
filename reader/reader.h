@@ -9,8 +9,8 @@ void read_vector_to(double* vec, int size);
 void read_matrix_to(double** mat, int size);
 
 // Функции для батчевого чтения матриц
-//void read_batch_vector_to(double* vec, int size);
-//void read_batch_matrix_to(double** mat, int size);
+double* read_vector_batch(int size, int rank, int proccess_count);
+double** read_matrix_batch(int size, int rank, int proccess_count);
 
 void print_vec(double* vec, int size);
 void print_matrix(double** mat, int size);
